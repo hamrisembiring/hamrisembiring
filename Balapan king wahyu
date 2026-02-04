@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game Aku</title>
+</head>
+<body>
+  <h1>🎮 Game Pertamaku</h1>
+  <p>Skor: <span id="score">0</span></p>
+  <button onclick="tambah()">Klik aku!</button>
+
+  <script>
+    let score = 0;
+    function tambah() {
+      score++;
+      document.getElementById("score").innerText = score;
+    }
+  </script>
+</body>
+</html>
